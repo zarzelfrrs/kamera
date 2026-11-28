@@ -1,0 +1,4 @@
+# Jaga gradlew tetap LF (kalau jadi CRLF di Windows, gagal jalan di Linux)
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
